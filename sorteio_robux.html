@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sorteio de Robux — Participe Já</title>
+  <meta name="description" content="Participe do sorteio de Robux. Clique no botão para acessar o servidor oficial do Roblox e confirmar sua participação." />
+  <meta property="og:title" content="Sorteio de Robux — Participe Já" />
+  <meta property="og:description" content="Participe do sorteio de Robux. Clique no botão para acessar o servidor oficial do Roblox e confirmar sua participação." />
+  <style>
+    :root{
+      --bg1: #0f172a;
+      --bg2: #0b1220;
+      --accent1: #00d4a6;
+      --accent2: #06b6d4;
+      --card: rgba(255,255,255,0.04);
+      --muted: rgba(255,255,255,0.7);
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+                   Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      background: radial-gradient(1000px 500px at 10% 10%, rgba(13,42,78,0.5), transparent),
+                  linear-gradient(180deg,var(--bg1),var(--bg2));
+      color: #e6eef8;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:24px;
+    }
+    .container{
+      width:100%;
+      max-width:980px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius:16px;
+      overflow:hidden;
+      box-shadow: 0 8px 30px rgba(2,6,23,0.7);
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:0;
+      min-height:360px;
+    }
+    .left{
+      padding:36px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      gap:18px;
+    }
+    .brand{
+      display:flex;
+      gap:12px;
+      align-items:center;
+    }
+    .logo{
+      width:56px;
+      height:56px;
+      border-radius:12px;
+      display:grid;
+      place-items:center;
+      background: linear-gradient(135deg,var(--accent1),var(--accent2));
+      color:#042026;
+      font-weight:700;
+      font-size:20px;
+      box-shadow: 0 6px 18px rgba(3,10,26,0.6);
+    }
+    h1{font-size:22px;margin:0}
+    p.lead{margin:0;color:var(--muted);line-height:1.5}
+    .btn{
+      margin-top:6px;
+      display:inline-flex;
+      gap:10px;
+      align-items:center;
+      padding:12px 18px;
+      border-radius:10px;
+      font-weight:700;
+      cursor:pointer;
+      border: none;
+      background: linear-gradient(90deg,var(--accent1),var(--accent2));
+      color:#032026;
+      box-shadow: 0 8px 20px rgba(2,6,23,0.5);
+      text-decoration:none;
+    }
+    .btn:focus{outline:3px solid rgba(0,212,166,0.15)}
+    .small{font-size:13px;color:rgba(230,238,248,0.75)}
+    .right{
+      padding:28px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      gap:12px;
+    }
+    .card{
+      background: var(--glass);
+      border-radius:12px;
+      padding:16px;
+      border:1px solid rgba(255,255,255,0.04);
+    }
+    ol{margin:8px 0 0 18px;padding:0}
+    li{margin-bottom:8px}
+    footer{font-size:12px;color:rgba(230,238,248,0.6);text-align:center;padding:12px}
+    @media (max-width:800px){
+      .container{grid-template-columns:1fr;min-height:unset}
+      .left,.right{padding:20px}
+      .logo{width:48px;height:48px;font-size:18px}
+    }
+  </style>
+</head>
+<body>
+  <main class="container" role="main">
+    <section class="left" aria-labelledby="title">
+      <div class="brand" role="img" aria-label="Presente">
+        <div class="logo">RBX</div>
+        <div>
+          <h1 id="title">Sorteio de Robux</h1>
+          <div class="small">Participe agora — clique no botão para abrir o servidor oficial do Roblox.</div>
+        </div>
+      </div>
+
+      <p class="lead">Boa sorte! Ao clicar em <strong>“Participe já”</strong> você será levado diretamente ao link do servidor Roblox onde o sorteio acontece. Não pedimos senhas nem dados sensíveis.</p>
+
+      <div>
+        <a id="participateBtn" class="btn" href="#" role="button" aria-label="Participar do sorteio" title="Participar do sorteio">
+          🎁 Participe já
+        </a>
+      </div>
+
+      <p class="small">Observação: Certifique-se de estar logado na sua conta Roblox. Este site apenas redireciona para o link fornecido pelo organizador do sorteio.</p>
+    </section>
+
+    <aside class="right" aria-labelledby="how">
+      <div class="card" id="how">
+        <h2 style="margin:0;font-size:16px">Como participar</h2>
+        <ol>
+          <li>Clique em <em>Participe já</em> (abre em nova aba).</li>
+          <li>Ao abrir o Roblox, confirme sua presença de acordo com as instruções do organizador.</li>
+          <li>Aguarde o resultado do sorteio divulgado pelo organizador no servidor.</li>
+        </ol>
+      </div>
+
+      <div class="card" aria-live="polite">
+        <strong>Segurança</strong>
+        <p class="small" style="margin-top:6px">Este site não solicita login. Se alguma página solicitar sua senha fora do site oficial do Roblox, não forneça — denuncie imediatamente.</p>
+      </div>
+
+      <div class="card">
+        <strong>Link do servidor</strong>
+        <p class="small" id="linkText">https://www.roblox.com/share?code=786071af6cf6ec49a21d084923f59aee&type=Server</p>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button id="openBtn" class="btn" aria-label="Abrir link em nova aba">🔗 Abrir link</button>
+          <button id="copyBtn" class="btn" aria-label="Copiar link">📋 Copiar</button>
+        </div>
+        <div id="copied" class="small" style="margin-top:8px;display:none;color:var(--accent1)">Link copiado para a área de transferência.</div>
+      </div>
+
+      <footer>© <span id="year"></span> Sorteio Robux — Este site apenas redireciona para o servidor do Roblox.</footer>
+    </aside>
+  </main>
+
+  <script>
+    const GIVEAWAY_URL = "https://www.roblox.com/share?code=786071af6cf6ec49a21d084923f59aee&type=Server";
+    const participateBtn = document.getElementById('participateBtn');
+    const openBtn = document.getElementById('openBtn');
+    const copyBtn = document.getElementById('copyBtn');
+    const linkText = document.getElementById('linkText');
+    const copied = document.getElementById('copied');
+    const year = document.getElementById('year');
+
+    year.textContent = new Date().getFullYear();
+
+    function openInNewTab(url){
+      const newWindow = window.open(url, '_blank', 'noopener,noreferrer');
+      if(!newWindow){
+        // popup blocked
+        alert('Bloqueador de pop-ups impediu a abertura do link. Por favor, permita pop-ups e tente novamente ou copie o link manualmente.');
+      }
+    }
+
+    participateBtn.addEventListener('click', function(e){
+      e.preventDefault();
+      openInNewTab(GIVEAWAY_URL);
+    });
+
+    openBtn.addEventListener('click', function(){
+      openInNewTab(GIVEAWAY_URL);
+    });
+
+    copyBtn.addEventListener('click', async function(){
+      try {
+        await navigator.clipboard.writeText(GIVEAWAY_URL);
+        copied.style.display = 'block';
+        setTimeout(()=> copied.style.display = 'none', 2500);
+      } catch (err) {
+        // fallback
+        const dummy = document.createElement('textarea');
+        dummy.value = GIVEAWAY_URL;
+        document.body.appendChild(dummy);
+        dummy.select();
+        try {
+          document.execCommand('copy');
+          copied.style.display = 'block';
+          setTimeout(()=> copied.style.display = 'none', 2500);
+        } catch(e){
+          alert('Não foi possível copiar automaticamente — selecione e copie manualmente:\n' + GIVEAWAY_URL);
+        }
+        document.body.removeChild(dummy);
+      }
+    });
+
+    // show the link on page (for clarity)
+    linkText.textContent = GIVEAWAY_URL;
+  </script>
+</body>
+</html>
